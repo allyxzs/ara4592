@@ -1,0 +1,33 @@
+{
+ "n": 4592,
+ "name": "Miniatures & Painting Chronicler",
+ "function": "miniatures & painting chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#f1fa8c",
+ "layout": "stack",
+ "port": 45920,
+ "defaults": [
+  40.0,
+  10.0,
+  3.0,
+  9.0
+ ],
+ "result": [
+  30.0,
+  3.33,
+  37.0,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (painting sessions)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 20 l10 22 24 3 -17 17 4 24 -21 -11 -21 11 4 -24 L26 45 l24 -3 Z\" fill=\"none\" stroke=\"#f1fa8c\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle cx=\"60\" cy=\"58\" r=\"7\" fill=\"#f1fa8c\"/><path d=\"M30 106 h60\" stroke=\"#f1fa8c\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
